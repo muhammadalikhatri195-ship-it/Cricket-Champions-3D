@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Champions 3D",
+  "description": "A complete, playable 3D international cricket video game featuring cinematic stadiums, realistic batting and bowling physics, World Cup, Career Mode, and live WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
